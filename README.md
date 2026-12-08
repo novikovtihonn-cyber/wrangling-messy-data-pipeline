@@ -27,5 +27,5 @@ Real-world analytical data rarely arrives in a single clean table. This project 
 * **Filtering Invalid Activations:** Merged cleaned sales records with system logs (`inner join` on `SUBS_ID` and `PROD_ID`) and removed short-lived/accidental connections lasting under **5 minutes**, isolating **4 valid subscriber activations** (`id2185490`, `id4651830`, `id5416547`, `id7642700`).
 
 ## 📂 Repository Structure
-* `data_ingestion_and_cleaning.ipynb` — Jupyter Notebook with the directory crawler, data cleaning pipeline, visualizations, and business takeaways.
+* `wrangling-messy-data-pipeline.ipynb` — Jupyter Notebook with the directory crawler, data cleaning pipeline, visualizations, and business takeaways.
 * `README.md` — Project documentation and key results.
